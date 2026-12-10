@@ -1,6 +1,6 @@
 {
   "name": "react-native-keyboard-shortcuts",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "custom keyboard shortcut module for React Native(Desktop)",
   "main": "./src/index.ts",
   "files": [
